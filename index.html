@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
 <meta name="theme-color" content="#09090b">
 <meta name="robots" content="noindex,nofollow">
 <title>Альфа AI Ассистент | Проект Рэдика Кулуева</title>
@@ -11,7 +12,9 @@
 <link rel="preload" href="assets/inter-bold.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="assets/inter.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="site.css?v=3">
-<script defer src="app.js?v=3"></script>
+<link rel="stylesheet" href="advisor.css?v=1">
+<script defer src="app.js?v=4"></script>
+<script defer src="advisor.js?v=1"></script>
 <script defer src="signal.js"></script>
 </head>
 <body id="top">
@@ -33,7 +36,7 @@
 <div class="kicker">Авторский проект Рэдика Кулуева</div>
 <h1 id="main">Альфа <em>AI</em><br>Ассистент</h1>
 <p class="tagline">Технологии для банка, время для клиента.</p>
-<div class="ctas"><a class="btn red" href="demo.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" class="i i-PanelsTopLeft" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>Открыть демо</a>
+<div class="ctas"><a class="btn red" href="#advisor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" class="i i-PanelsTopLeft" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>Открыть демо</a>
 <button class="outline" type="button" data-play><svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor" class="tri"><path d="M5 3.8Q5 1.8 6.8 2.85L17 9Q18.6 10 17 11L6.8 17.15Q5 18.2 5 16.2Z"/></svg>Смотреть видео <span class="time">3:20</span></button></div>
 </div>
 </section>
@@ -53,7 +56,7 @@
 <div class="mock">
 <div class="mocktop"><span class="mockbrand"><img alt="" src="assets/mark.svg" width="17">Рабочее окно</span><span class="phone" id="phase"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" class="i i-PhoneIncoming" aria-hidden="true"><path d="M16 2v6h6"/><path d="m22 2-6 6"/><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Входящий звонок</span></div>
 <div class="mockbody">
-<div class="identity"><div class="companyIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" class="i i-Building2" aria-hidden="true"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></svg></div><div><h3>ООО «Меридиан Форм»</h3><span>ИНН 0000000101<span class="industry"> · Производство мебели</span></span></div></div>
+<div class="identity"><div class="companyIcon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" class="i i-Building2" aria-hidden="true"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></svg></div><div><h3><a href="#advisor" class="company-link" aria-label="Информация о компании ООО «Меридиан Форм»">ООО «Меридиан Форм»<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v2"/></svg></a></h3><span>ИНН 0000000101<span class="industry"> · Производство мебели</span></span></div></div>
 <div class="sample" id="sample0">
 <div class="amount"><div><span class="muted">Поступления на счёт</span><strong>18,4 млн ₽</strong><small>Ноябрь 2026</small></div>
 <svg viewBox="0 0 240 86" role="img" aria-label="Иллюстрация динамики поступлений">
@@ -75,11 +78,62 @@
 <div class="checkrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" class="i i-Bell" aria-hidden="true"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></svg><span>Напоминание<small>15 декабря в 10:45, Уфа</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" class="i i-CircleCheck" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></div>
 </div>
 </div>
-<div class="mockbottom"><span>Данные вымышлены</span><a id="example" href="demo.html#incoming">Проверить номер</a></div>
+<div class="mockbottom"><span>Данные вымышлены</span><a id="example" href="#advisor" data-scenario="incoming">Проверить номер</a></div>
 </div>
 </div>
 </section>
-<section class="demo-strip"><div class="wrap strip"><div><h3>Попробуйте на примере одного звонка</h3><p>Макет работает без доступа к системам банка и микрофону.</p></div><a class="btn black" href="demo.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" class="i i-PanelsTopLeft" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>Открыть демо</a></div></section>
+<section id="advisor" aria-labelledby="advisor-title" tabindex="-1">
+<div class="wrap advisor-content">
+<div class="advisor-heading">
+  <h2 id="advisor-title">Рабочее окно советника МСП</h2>
+  <span>Вымышленные данные</span>
+</div>
+<p class="guide">Откройте <button data-detail="products" aria-haspopup="dialog">счета</button>, <button data-detail="credit" aria-haspopup="dialog">кредиты</button> или <button data-detail="group" aria-haspopup="dialog">связи компании</button>. Кнопка «Итог голосом» покажет, как из диктовки появляются заметка и напоминание.</p>
+<div class="modes" role="group" aria-label="Режим работы">
+<div><button id="incoming" class="active" aria-pressed="true" data-mode="in" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 2v6h6"/><path d="m22 2-6 6"/><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg> Входящий</button>
+<button id="outgoing" aria-pressed="false" data-mode="out" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m16 8 6-6"/><path d="M22 8V2h-6"/><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg> Исходящий</button>
+<button id="search" aria-pressed="false" data-mode="find" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg> Поиск по ИНН</button>
+<button data-detail="plan" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></svg> План дня</button></div>
+<button data-detail="docs" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v6"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="m14 20 2 2 4-4"/></svg> Документы</button>
+</div>
+<div id="screen">
+<div class="device" id="dossier">
+<div class="tool">
+ <div class="inline"><span class="good" id="callIcon"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 2v6h6"/><path d="m22 2-6 6"/><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg></span><b id="callMode">Входящий звонок</b><span class="dim" id="number">+7 (000) 000-00-16</span></div>
+ <span class="inline good" id="verified"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21a8 8 0 0 1 13.292-6"/><circle cx="10" cy="8" r="5"/><path d="m16 19 2 2 4-4"/></svg> Компания выбрана, полномочия проверены</span>
+</div>
+<div class="profile">
+<div class="flex company-header"><div>
+<h3 class="company"><button data-detail="company" aria-haspopup="dialog">ООО «Меридиан Форм»<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></h3>
+<div class="mid"><span>ИНН 0000000101</span><span>Производство мебели</span><span>ОКВЭД 31.01</span></div></div>
+<div class="person"><b>Анна Ветрова</b><div class="mid">Генеральный директор</div></div></div>
+<div class="stats" role="group" aria-label="Показатели компании">
+<div><button class="stat" data-detail="accounts" aria-haspopup="dialog"><span class="sub">Поступления на счёт <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span><strong>18,4 млн ₽</strong><span class="small">Ноябрь 2026</span></button></div>
+<div><button class="stat" data-detail="company" aria-haspopup="dialog"><span class="sub">Выручка за год <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span><strong>212 млн ₽</strong><span class="small">2025 год, СПАРК</span></button></div>
+<div><button class="stat" data-detail="payroll" aria-haspopup="dialog"><span class="sub">Численность <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span><strong>84 сотрудника</strong><span class="small warn">47 вне зарплатного проекта</span></button></div>
+<div><button class="stat" data-detail="group" aria-haspopup="dialog"><span class="sub">Группа компаний <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span><strong>2 компании</strong><span class="small warn">1 не обслуживается в банке</span></button></div>
+</div>
+<div class="dashboard"><div class="readout" role="group" aria-label="Разделы досье">
+<button data-detail="products" aria-haspopup="dialog"><span><b>Счета и продукты</b><span class="mid">РКО и торговый эквайринг активны. Зарплату через банк получают 37 из 84 сотрудников.</span></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+<button data-detail="credit" aria-haspopup="dialog"><span><b>Кредиты и заявки</b><span class="mid">Кредит на 4 млн ₽ погашен в мае. Банк рассматривает заявку на пополнение оборотных средств.</span></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+<button data-detail="group" aria-haspopup="dialog"><span><b>Связи и контроль</b><span class="mid">Анна Ветрова владеет 70% компании и 60% ООО «Меридиан Сбыт».</span></span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+</div><div class="action" id="advice"><div class="sub inline" id="actionhead"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg> <span id="actlabel">Следующий вопрос</span></div>
+<h4 id="ask">«К какой дате заказчику нужна гарантия по контракту?»</h4>
+<p id="why">10 декабря клиент сообщил о победе в закупке. В SFA пока нет срока предоставления гарантии.</p>
+<p id="later">Если клиент готов обсудить выплаты, уточните, как получают зарплату остальные 47 сотрудников.</p>
+<div class="actions"><button class="primary" id="voiceBtn" aria-haspopup="dialog" data-action="startVoice"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19v3"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><rect x="9" y="2" width="6" height="13" rx="3"/></svg> Итог голосом</button><button class="knowledge" data-detail="knowledge" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg> АБУК</button></div>
+</div></div></div></div></div>
+<div id="status" role="status" aria-live="polite"></div>
+<div class="foot">
+<p>Звонки и диктовка имитируются. Доступа к микрофону и системам банка нет. Используйте только вымышленные данные.</p>
+<button data-action="resetDemo" class="under"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg> Начать заново</button>
+</div>
+<dialog id="dlg" aria-labelledby="modalTitle">
+ <div class="flex dtop"><span id="tag" class="sub">Демонстрация</span><button aria-label="Закрыть" data-action="closeD"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
+ <div id="inner"></div>
+</dialog>
+</div>
+</section>
 <section id="video" aria-labelledby="video-title">
 <div class="wrap movie portrait">
 <div class="videoText"><div class="kicker">Видео прототипа</div><h2 id="video-title">Одна диктовка.<br>Две задачи.</h2><p class="desc">В тестовой CRM я создал звонок и встречу одной фразой. При сверке обнаружил разницу в пять часов. Поэтому в проекте ассистент проверяет время и часовой пояс после записи.</p>

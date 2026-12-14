@@ -1,0 +1,215 @@
+/* Connect the small sample to the full, always-visible client dossier. */
+#project{padding-bottom:clamp(28px,4vw,60px)}
+.company-link{display:inline-flex;align-items:center;gap:.4em}
+.company-link svg{width:1em;height:1em;color:#75757e;flex:none}
+.company-link:is(:hover,:focus-visible),.company-link:hover svg{color:var(--scarlet)}
+#example{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:var(--scarlet);color:white;padding:10px 17px;border-radius:11px;text-align:center;line-height:1.24}
+#example:hover{background:#bd1d18;text-decoration:none}
+.mockbottom{padding-block:12px}
+#advisor{
+ --panel:#1a1d22;--raise:#262a31;--stroke:#3b4048;--fog:#bfc6d1;
+ --green:#84e4be;--gold:#ffda94;--coral:#ff786e;
+ background:#101216;color:#f6f7fa;line-height:1.43;
+ color-scheme:dark;outline:none;
+}
+#advisor .advisor-content{padding-block:clamp(36px,4.2vw,68px) clamp(22px,3vw,42px)}
+#advisor svg{width:1.26em;height:1.26em;flex:none;vertical-align:middle}
+#advisor button{transition:background .16s,color .16s,border-color .16s}
+#advisor button:focus-visible{outline:2px solid #ff9188;outline-offset:2px}
+#advisor .advisor-heading,#advisor .flex,#advisor .tool,#advisor .foot{display:flex;align-items:center;justify-content:space-between;gap:16px}
+#advisor-title{font-size:clamp(1.75rem,2.7vw,2.55rem);line-height:1.15;letter-spacing:-.043em}
+#advisor .advisor-heading>span,#advisor .sub{text-transform:uppercase;font-size:.81rem;letter-spacing:.045em;font-weight:700;color:#b1bac8}
+#advisor .advisor-heading>span{font-weight:400;white-space:nowrap}
+#advisor .guide{font-size:1.08rem;line-height:1.48;color:var(--fog);max-width:76ch;margin:12px 0 24px;text-wrap:pretty}
+#advisor .modes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:16px}
+#advisor .modes>div{display:contents}
+#advisor .modes button,#advisor .primary,#advisor .secondary,#advisor .knowledge{
+ display:inline-flex;align-items:center;justify-content:center;gap:8px;
+ border:1px solid #464d57;border-radius:12px;min-height:48px;
+ font-size:1rem;padding:10px 13px;background:var(--raise);line-height:1.32
+}
+#advisor .modes button:hover,#advisor .secondary:hover,#advisor .knowledge:hover{background:#333840;border-color:#626975}
+#advisor .modes button.active,#advisor .primary{background:#d92821;border-color:#f04d44;color:white}
+#advisor .primary,#advisor .secondary,#advisor .knowledge{font-weight:bold}
+#advisor .modes button.active:hover,#advisor .primary:hover{background:#be211a}
+#advisor .device{background:var(--panel);border-radius:22px;border:1px solid #464c56;overflow:hidden}
+#advisor .tool{padding:16px 26px;background:#23272d;border-bottom:1px solid var(--stroke);font-size:1.03rem;flex-wrap:wrap;gap:10px}
+#advisor .inline{display:inline-flex;align-items:center;gap:9px;flex-wrap:wrap}
+#advisor .good{color:var(--green)}
+#advisor .warn{color:var(--gold)}
+#advisor #verified{font-size:.96rem;flex-wrap:nowrap}
+#advisor .dim{font-variant-numeric:tabular-nums;color:#d9dfe9;white-space:nowrap}
+#advisor .profile{padding:24px 26px}
+#advisor .company-header{flex-wrap:wrap;gap:12px}
+#advisor .company{font-size:clamp(1.55rem,2.2vw,2rem);line-height:1.2;letter-spacing:-.043em}
+#advisor .company button{display:inline-flex;align-items:center;gap:4px;text-align:left}
+#advisor .company svg{height:.8em;width:.8em;color:var(--fog)}
+#advisor .mid{color:var(--fog);display:block;font-size:1.02rem;line-height:1.45}
+#advisor .company+.mid{display:flex;gap:3px 14px;flex-wrap:wrap;margin-top:5px}
+#advisor .company+.mid span{white-space:nowrap}
+#advisor .company+.mid span+span:before{content:"";border-left:1px solid #616772;display:inline-block;height:.83em;margin-right:14px;vertical-align:-.01em}
+#advisor .person{font-size:1.15rem;text-align:right}
+#advisor .stats{display:grid;grid-template-columns:1.06fr .94fr 1.06fr 1fr;border-block:1px solid var(--stroke);margin-block:21px;padding-block:19px}
+#advisor .stats>div{min-width:0;padding-inline:clamp(12px,1.3vw,23px)}
+#advisor .stats>div+div{border-left:1px solid #424852}
+#advisor .stats>div:first-child{padding-left:0}
+#advisor .stats>div:last-child{padding-right:0}
+#advisor .stat{width:100%;height:100%;display:flex;align-items:stretch;flex-direction:column;text-align:left}
+#advisor .stat .sub{display:flex;justify-content:space-between;align-items:center;gap:3px;letter-spacing:.015em}
+#advisor .stat svg{height:17px;width:17px}
+#advisor .stat strong{font-size:clamp(1.35rem,1.9vw,1.79rem);letter-spacing:-.04em;line-height:1.22;margin:5px 0}
+#advisor .stat .small{font-size:.96rem;line-height:1.4;color:var(--fog)}
+#advisor .stat .warn{color:var(--gold)}
+#advisor .dashboard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,3.8vw,52px)}
+#advisor .readout{display:flex;flex-direction:column}
+#advisor .readout button,#advisor .btnrow{display:flex;align-items:center;justify-content:space-between;gap:16px;text-align:left;width:100%}
+#advisor .readout button{border-bottom:1px solid var(--stroke);flex:1;padding:16px 0}
+#advisor .readout button:first-child{padding-top:0}
+#advisor .readout button:last-child{padding-bottom:0;border:0}
+#advisor .readout b{display:block;font-size:1.18rem;line-height:1.25;letter-spacing:-.028em;margin-bottom:5px}
+#advisor .readout svg,#advisor .btnrow svg{color:#c4cbd6}
+#advisor button:is(:hover,:focus-visible) :is(strong,b,svg),#advisor .company button:is(:hover,:focus-visible){color:var(--coral)}
+#advisor :is(.primary,.active):hover svg{color:inherit}
+#advisor .action{background:var(--raise);padding:clamp(20px,2.2vw,32px);border-radius:17px;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+#advisor #actionhead{color:var(--coral);letter-spacing:.085em;font-size:.92rem}
+#advisor .done #actionhead{color:var(--green)}
+#advisor .pending #actionhead{color:var(--gold)}
+#advisor #ask{font-size:clamp(1.34rem,1.95vw,1.84rem);line-height:1.24;letter-spacing:-.04em;margin:12px 0 0;text-wrap:pretty}
+#advisor .action p{font-size:1.04rem;line-height:1.46;color:var(--fog);margin-top:12px;text-wrap:pretty}
+#advisor .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+#advisor .knowledge{background:none;border-color:transparent}
+#advisor .foot{margin-top:16px;color:var(--fog);font-size:.91rem;gap:18px}
+#advisor .foot p{max-width:88ch}
+#advisor .under{flex:none;display:inline-flex;align-items:center;gap:7px;min-height:44px;text-decoration:underline;text-underline-offset:4px;color:#e3e7ed}
+#advisor #status button{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid #48505c;text-align:left;border-radius:13px;width:100%;padding:14px;margin-top:14px}
+#advisor #status button span{flex:1}
+#advisor #status button:hover{background:var(--raise)}
+/* Native modal dialogs stay in the top layer of the full page. */
+#dlg{--bg:#22262c;background:var(--bg);color:#fff;border:1px solid #49515d;max-height:90vh;max-height:90dvh;width:min(670px,94vw);padding:0 26px 26px;overscroll-behavior:contain;scroll-padding-top:72px;font-size:1.125rem;line-height:1.42;letter-spacing:-.018em}
+#dlg::backdrop{background:rgba(3,5,9,.78);backdrop-filter:blur(6px)}
+#dlg .dtop{position:sticky;top:0;background:var(--bg);padding:14px 0 9px;z-index:1}
+#dlg .dtop button{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;background:#323840}
+#dlg .dtop button:hover{background:#454c57}
+#dlg #tag{font-size:.8rem;color:var(--fog);letter-spacing:.05em}
+#dlg #modalTitle{outline:none;font-size:clamp(1.36rem,2.2vw,1.85rem);line-height:1.23;margin:4px 0 18px;letter-spacing:-.04em}
+#dlg p{color:#c8ced8;font-size:1.05rem;margin-bottom:14px}
+#dlg p:empty{display:none}
+#dlg .row{padding:15px 0;border-top:1px solid var(--stroke)}
+#dlg .row p{margin:6px 0 0}
+#dlg .row:last-child{padding-bottom:0}
+#dlg .caution,#dlg #hint,#dlg #invalid{color:var(--gold);margin-block:8px}
+#dlg .smallnote{color:var(--fog);font-size:.94rem;margin-top:6px}
+#dlg .primary,#dlg .secondary{margin:10px 10px 0 0;max-width:100%}
+#dlg .primary+.row,#dlg .secondary+.row{margin-top:18px}
+#dlg label{display:block;margin:12px 0;font-weight:700}
+#dlg input,#dlg textarea{display:block;min-width:0;width:100%;max-width:100%;padding:12px;border:1px solid #616978;background:#15191e;color:#fff;appearance:none;-webkit-appearance:none;border-radius:9px;font:inherit;font-weight:400;font-size:1rem;margin-top:8px}
+#dlg textarea{min-height:110px;resize:vertical}
+#dlg .quote{font-size:1.2rem;color:#fff;border-left:3px solid var(--coral);padding-left:15px;margin-block:18px}
+#dlg .stateicon{margin-right:7px}
+#dlg .digits{display:flex;gap:12px;justify-content:space-between;margin:9px 0 14px}
+#dlg .digits span{flex:1;color:#c3cbd3;font-size:.95rem}
+#dlg .digits b{display:block;font-size:1.65rem;letter-spacing:-.04em}
+#dlg .twoparts{height:9px;border-radius:6px;background:var(--gold);overflow:hidden;margin-bottom:18px}
+#dlg .twoparts div{height:100%;background:var(--green)}
+#dlg :is(#memo,#previewMemo,#savedtext){white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:1100px){
+ #advisor .stats>div{padding-inline:13px}
+ #advisor .stat .sub{font-size:.75rem}
+ #advisor .stat .small{font-size:.9rem}
+ #advisor .modes button{font-size:.94rem;padding-inline:5px}
+}
+@media(max-width:980px){
+ #advisor .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 0}
+ #advisor .stats>div:nth-child(odd){border:0;padding-left:0}
+ #advisor .stats>div:nth-child(even){padding-right:0}
+ #advisor .dashboard{grid-template-columns:1fr;gap:24px}
+ #advisor .action{grid-row:1}
+ #advisor .person{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;text-align:left}
+ #advisor .foot{flex-direction:column;align-items:start;gap:5px}
+ #advisor .tool{font-size:1rem;padding:15px 19px}
+ #advisor .profile{padding:19px}
+ #advisor .advisor-heading{flex-wrap:wrap;gap:8px}
+}
+@media(max-width:815px){
+ #advisor .modes{grid-template-columns:1fr 1fr;gap:8px}
+ #advisor .modes button:last-of-type[data-detail="docs"]{grid-column:1/-1}
+ #advisor .modes button{font-size:1rem;min-height:45px}
+ #advisor .advisor-heading{align-items:start;flex-direction:column-reverse}
+}
+@media(max-width:620px){
+ #advisor .advisor-content{width:calc(100% - 24px);padding-block:26px 16px}
+ #advisor-title{font-size:clamp(1.28rem,5.25vw,1.66rem)}
+ #advisor .advisor-heading,#advisor .guide,#advisor .foot{padding-inline:4px}
+ #advisor .advisor-heading>span{font-size:.77rem;letter-spacing:.06em}
+ #advisor .guide{font-size:1rem;margin:10px 0 18px;line-height:1.42}
+ #advisor .modes{margin-bottom:13px}
+ #advisor .modes button{font-size:.94rem;gap:7px;border-radius:10px}
+ #advisor .device{border-radius:18px}
+ #advisor .tool{padding:13px 14px;gap:9px;font-size:.94rem}
+ #advisor .inline{gap:6px}
+ #advisor #verified{font-size:.89rem}
+ #advisor .profile{padding:16px 14px}
+ #advisor .company{font-size:1.41rem}
+ #advisor .company+.mid{gap:4px 9px;font-size:.93rem}
+ #advisor .company+.mid span+span:before{margin-right:9px}
+ #advisor .company+.mid span:last-child:before{display:none}
+ #advisor .company+.mid span:last-child{width:100%}
+ #advisor .person{font-size:1rem;gap:3px 8px}
+ #advisor .person .mid{font-size:.94rem}
+ #advisor .stats{padding-block:14px;gap:17px 0;margin-block:15px 17px}
+ #advisor .stats>div{padding-inline:10px}
+ #advisor .stat .sub{font-size:.746rem;line-height:1.3;letter-spacing:0;min-height:1.34em}
+ #advisor .stat svg{width:14px;height:14px}
+ #advisor .stat strong{font-size:clamp(1.05rem,4.6vw,1.34rem);margin-block:4px}
+ #advisor .stat .small{font-size:.89rem}
+ #advisor .action{padding:16px;border-radius:14px}
+ #advisor #actionhead{font-size:.875rem}
+ #advisor #ask{font-size:1.3rem}
+ #advisor .action p{font-size:1rem}
+ #advisor .actions{gap:8px;margin-top:16px}
+ #advisor .actions button{min-height:45px;padding:10px 11px;font-size:.95rem;gap:6px}
+ #advisor .readout button{gap:12px}
+ #advisor .readout .mid{font-size:1rem}
+ #advisor .foot{font-size:.88rem}
+ #dlg{padding:0 17px 18px;width:94vw;border-radius:19px;font-size:1.08rem}
+ #dlg .dtop{padding:12px 0 7px;gap:6px}
+ #dlg #tag{font-size:.75rem;letter-spacing:.03em}
+ #dlg .dtop button{width:42px;height:42px}
+ #dlg .row{padding-block:13px}
+ #dlg p{font-size:1rem}
+ #dlg .primary,#dlg .secondary{width:100%;margin-right:0;overflow-wrap:anywhere}
+ #dlg .digits span{font-size:.875rem}
+ #dlg .digits b{font-size:1.45rem}
+ #dlg .quote{font-size:1.1rem}
+ #dlg .btnrow{gap:10px}
+}
+@media(max-width:400px){
+ #advisor .tool,#advisor .profile{padding-inline:11px}
+ #advisor .stats>div{padding-inline:8px}
+ #advisor .stat .sub{font-size:.707rem}
+ #advisor .stat .small{font-size:.85rem}
+ #advisor .actions button{font-size:.89rem;padding-inline:8px}
+ #advisor .company+.mid{font-size:.873rem}
+ #advisor .modes button{font-size:.9rem}
+ #example{padding-inline:10px}
+}
+@media(max-width:359px){
+ #advisor .stat .sub{min-height:2.6em}
+ #advisor .company+.mid span+span:before{display:none}
+ #advisor .company+.mid span{width:100%}
+ #advisor .modes button{font-size:.84rem;gap:4px}
+ #advisor .action{padding:12px}
+ #advisor .actions{gap:4px}
+ #advisor .actions button{padding-inline:6px}
+ #advisor .person{align-items:start;flex-direction:column}
+}
+#advisor .guide button{color:#fff;font-weight:700;line-height:1.55;text-decoration:underline;text-decoration-color:#ff756c;text-underline-offset:.2em;text-decoration-thickness:1px}
+#advisor .guide button:hover{color:var(--coral)}
+@media(max-width:402px){
+ #advisor .stats>div:nth-child(-n+2) .stat .sub{min-height:2.6em;align-items:flex-start}
+ #advisor .stat .sub svg{margin-top:1px}
+}
+@media(max-width:359px){
+ #advisor .company{font-size:1.2rem}
+ #advisor-title{text-wrap:balance}
+}

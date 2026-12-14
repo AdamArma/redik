@@ -27,7 +27,7 @@ steps.forEach((s,i)=>{
   if(s.open){s.open=false;return}
   steps.forEach((t,k)=>{t.open=i===k;one('#sample'+k).hidden=k!==i});
   one('#phase').replaceChildren(phaseIcons[i],document.createTextNode(statuses[i]));
-  one('#example').href='demo.html#'+targets[i];
+  one('#example').dataset.scenario=targets[i];
   one('#example').textContent=links[i];
  };
 });
